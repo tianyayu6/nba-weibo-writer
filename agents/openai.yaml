@@ -1,0 +1,4 @@
+interface:
+  display_name: "NBA 微博写作"
+  short_description: "为中文NBA账号撰写短评、复盘、人物故事与深度长文"
+  default_prompt: "Use $nba-weibo-writer to write an original NBA Weibo post from the topic and verified facts I provide."
